@@ -1,0 +1,33 @@
+{
+  "name": "kingfisher",
+  "source": "uzh-rpg/agile_flight envsim/parameters/quads/kingfisher.yaml and blackbird.yaml @03dc117; drag 0.26, 0.26, 0.30 N/(m/s) divided by the mass; battery and v_pitch see data/SOURCES.md",
+  "mass": 0.75,
+  "inertia": [0.0025, 0.0021, 0.0043],
+  "rotor_xy": [
+    [0.0775, -0.1],
+    [-0.0775, 0.1],
+    [-0.0775, -0.1],
+    [0.0775, 0.1]
+  ],
+  "spin": [-1.0, -1.0, 1.0, 1.0],
+  "kappa": 0.022,
+  "f_min": 0.0,
+  "f_max": 8.5,
+  "omega_max": [10.0, 10.0, 4.0],
+  "motor_tau": 0.033,
+  "k_f": 1.562522e-6,
+  "drag": [0.3467, 0.3467, 0.4],
+  "v_pitch": 48.0,
+  "radius": 0.19,
+  "battery": {
+    "enabled": true,
+    "cells": 4,
+    "capacity_ah": 1.8,
+    "r_cell": 0.0045,
+    "u0": [4.2, -0.1102178, 0.0103368, -4.3778e-4],
+    "thrust_a": -0.099478,
+    "thrust_b": 2.638588,
+    "v_nom": 15.5,
+    "k_power": 11.0
+  }
+}

@@ -1,0 +1,24 @@
+[package]
+name = "gatecrash"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Time-optimal quadrotor racing: planner, MPC and simulator"
+
+[features]
+f32 = []
+json = ["dep:serde", "dep:serde_json"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"], optional = true }
+serde_json = { version = "1", optional = true }
+
+[[bench]]
+name = "qp"
+harness = false
+
+[[bench]]
+name = "race"
+harness = false

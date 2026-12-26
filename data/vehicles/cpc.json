@@ -1,0 +1,33 @@
+{
+  "name": "cpc",
+  "source": "uzh-rpg/rpg_time_optimal quads/quad.yaml @f5541b6; yaw rate, arm angle and thrust limit as in FSC-Lab/TOGT-Planner parameters/cpc/cpc_quad.yaml @0ed9afb",
+  "mass": 0.85,
+  "inertia": [0.001, 0.001, 0.0017],
+  "rotor_xy": [
+    [0.10606601717798213, -0.10606601717798213],
+    [-0.10606601717798213, 0.10606601717798213],
+    [-0.10606601717798213, -0.10606601717798213],
+    [0.10606601717798213, 0.10606601717798213]
+  ],
+  "spin": [-1.0, -1.0, 1.0, 1.0],
+  "kappa": 0.05,
+  "f_min": 0.0,
+  "f_max": 6.879,
+  "omega_max": [15.0, 15.0, 3.0],
+  "motor_tau": 0.0,
+  "k_f": 1.562522e-6,
+  "drag": [0.0, 0.0, 0.0],
+  "v_pitch": 0.0,
+  "radius": 0.0,
+  "battery": {
+    "enabled": false,
+    "cells": 4,
+    "capacity_ah": 1.8,
+    "r_cell": 0.0045,
+    "u0": [4.2, -0.1102178, 0.0103368, -4.3778e-4],
+    "thrust_a": -0.099478,
+    "thrust_b": 2.638588,
+    "v_nom": 15.5,
+    "k_power": 11.0
+  }
+}

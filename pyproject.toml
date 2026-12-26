@@ -1,0 +1,35 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "gatecrash"
+description = "Time-optimal quadrotor trajectories through gates, with the MPC, estimator and simulator that fly them"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=1.24"]
+dynamic = ["version"]
+keywords = ["quadrotor", "trajectory optimization", "drone racing", "model predictive control", "interior point"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.7"]
+test = ["pytest", "ruff", "scipy", "casadi", "clarabel", "matplotlib>=3.7"]
+
+[project.scripts]
+gatecrash = "gatecrash.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ShaoTH-C/gatecrash"
+
+[tool.maturin]
+manifest-path = "crates/gatecrash-py/Cargo.toml"
+module-name = "gatecrash._core"
+python-source = "python"
+include = [{ path = "data/**/*", format = "sdist" }]
+strip = true
+
+[tool.pytest.ini_options]
+testpaths = ["python/tests"]
+pythonpath = ["ref"]

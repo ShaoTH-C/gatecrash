@@ -1,0 +1,16 @@
+{
+  "name": "split-s",
+  "source": "FSC-Lab/TOGT-Planner resources/racetrack/race_uzh_19g.yaml @0ed9afb, MIT",
+  "start": {"p": [-5.0, 4.5, 1.2], "yaw": 0.0},
+  "z_min": 0.3,
+  "gates": [
+    {"p": [-1.1, -1.6, 3.6], "yaw": 0.0, "pitch": 0.0, "shape": "rect", "w": 2.4, "h": 2.4, "margin": 0.25},
+    {"p": [9.2, 6.6, 1.0], "yaw": -0.349066, "pitch": 0.0, "shape": "rect", "w": 2.4, "h": 2.4, "margin": 0.25},
+    {"p": [9.2, -4.0, 1.2], "yaw": -2.268928, "pitch": 0.0, "shape": "rect", "w": 2.4, "h": 2.4, "margin": 0.25},
+    {"p": [-4.5, -6.0, 3.5], "yaw": 3.141593, "pitch": 0.0, "shape": "rect", "w": 2.4, "h": 2.4, "margin": 0.25},
+    {"p": [-4.5, -6.0, 0.8], "yaw": 0.0, "pitch": 0.0, "shape": "rect", "w": 2.4, "h": 2.4, "margin": 0.25},
+    {"p": [4.75, -0.9, 1.2], "yaw": 1.22173, "pitch": 0.0, "shape": "rect", "w": 2.4, "h": 2.4, "margin": 0.25},
+    {"p": [-2.8, 6.8, 1.2], "yaw": -2.792527, "pitch": 0.0, "shape": "rect", "w": 2.4, "h": 2.4, "margin": 0.25}
+  ],
+  "order": [0, 1, 2, 3, 4, 5, 6, 0]
+}

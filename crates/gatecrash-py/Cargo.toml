@@ -1,0 +1,20 @@
+[package]
+name = "gatecrash-py"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[lib]
+name = "gatecrash_py"
+crate-type = ["cdylib"]
+doc = false
+
+[dependencies]
+gatecrash = { path = "../gatecrash", features = ["json"] }
+numpy = "0.30"
+pyo3 = { version = "0.30", features = ["abi3-py310"] }
+# for the feature: numbers have to come back from a file or a pickle to the last bit
+serde_json = { version = "1", features = ["float_roundtrip"] }

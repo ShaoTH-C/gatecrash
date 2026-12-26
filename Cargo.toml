@@ -1,0 +1,19 @@
+[workspace]
+resolver = "2"
+members = ["crates/gatecrash", "crates/gatecrash-py"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+license = "MIT"
+repository = "https://github.com/ShaoTH-C/gatecrash"
+
+[profile.dev]
+opt-level = 2
+debug = "line-tables-only"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1

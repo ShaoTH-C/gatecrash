@@ -1,0 +1,6 @@
+# name stages seconds
+kingfisher 155 6.089021
+point 155 5.756271
+cpc 171 6.358480
+moved 155 6.068346
+rough 155 6.651365

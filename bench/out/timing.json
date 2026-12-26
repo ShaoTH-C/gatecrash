@@ -1,0 +1,45 @@
+[
+ {
+  "what": "split-s: plan, 25 iterations, 164 nodes",
+  "median_ms": 119.95560000650585,
+  "p99_ms": 119.95560000650585,
+  "n": 1
+ },
+ {
+  "what": "figure8: plan, 24 iterations, 125 nodes",
+  "median_ms": 92.74210000876337,
+  "p99_ms": 92.74210000876337,
+  "n": 1
+ },
+ {
+  "what": "oval: plan, 30 iterations, 130 nodes",
+  "median_ms": 123.71539999730885,
+  "p99_ms": 123.71539999730885,
+  "n": 1
+ },
+ {
+  "what": "alphapilot: plan, 25 iterations, 208 nodes",
+  "median_ms": 172.14320006314665,
+  "p99_ms": 172.14320006314665,
+  "n": 1
+ },
+ {
+  "what": "split-s: new line for a gate moved by 5 cm",
+  "median_ms": 2.1145499194972217,
+  "p99_ms": 22.751182997599173,
+  "n": 80,
+  "ready": 1.0
+ },
+ {
+  "what": "split-s: one tick of the MPC",
+  "median_ms": 0.8185999467968941,
+  "p99_ms": 0.8493379480205476,
+  "n": 619
+ },
+ {
+  "what": "split-s: one race of 6.2 s",
+  "median_ms": 549.0405999589711,
+  "p99_ms": 549.0405999589711,
+  "n": 1
+ }
+]

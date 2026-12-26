@@ -1,0 +1,94 @@
+[
+ {
+  "track": "split-s-19wp",
+  "nodes": 866,
+  "converged": true,
+  "time": 17.609684959947714,
+  "iterations": 184,
+  "seconds": 5.7374491999999995,
+  "published": [
+   {
+    "by": "CPC",
+    "time": 17.58,
+    "seconds": 2718
+   },
+   {
+    "by": "Zhou et al.",
+    "time": 17.58,
+    "seconds": 61.32
+   },
+   {
+    "by": "AOS",
+    "time": 17.89,
+    "seconds": 6.24
+   }
+  ],
+  "ipopt": 17.610449540470874,
+  "ipopt_seconds": 10.582848499994725,
+  "ipopt_status": "Solve_Succeeded"
+ },
+ {
+  "track": "split-s-19wp",
+  "nodes": 866,
+  "converged": true,
+  "time": 17.60975167880116,
+  "iterations": 57,
+  "seconds": 2.0115361,
+  "published": [
+   {
+    "by": "CPC",
+    "time": 17.58,
+    "seconds": 2718
+   },
+   {
+    "by": "Zhou et al.",
+    "time": 17.58,
+    "seconds": 61.32
+   },
+   {
+    "by": "AOS",
+    "time": 17.89,
+    "seconds": 6.24
+   }
+  ],
+  "ipopt": 17.610449540470874,
+  "ipopt_seconds": 9.882844000007026,
+  "ipopt_status": "Solve_Succeeded"
+ },
+ {
+  "track": "split-s-19g",
+  "nodes": 435,
+  "converged": true,
+  "time": 16.542239995174196,
+  "iterations": 78,
+  "seconds": 1.8361992,
+  "published": [
+   {
+    "by": "AOS-TOGT",
+    "time": 16.83,
+    "seconds": null
+   }
+  ],
+  "ipopt": 16.54055172729667,
+  "ipopt_seconds": 6.014390399912372,
+  "ipopt_status": "Solve_Succeeded"
+ },
+ {
+  "track": "split-s-19g",
+  "nodes": 866,
+  "converged": true,
+  "time": 16.52472319358433,
+  "iterations": 64,
+  "seconds": 3.2024698,
+  "published": [
+   {
+    "by": "AOS-TOGT",
+    "time": 16.83,
+    "seconds": null
+   }
+  ],
+  "ipopt": 16.524503180484167,
+  "ipopt_seconds": 9.928365499945357,
+  "ipopt_status": "Solve_Succeeded"
+ }
+]

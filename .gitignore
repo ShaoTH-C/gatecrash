@@ -1,0 +1,17 @@
+target/
+build/
+dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.egg-info/
+*.pyd
+*.so
+*.log
+*.py[cod]
+*.dll
+*.npz
+*.csv
+*.gif
+bench/local/
