@@ -90,7 +90,7 @@ def profile():
         a, b = gate.p[:2] - d, gate.p[:2] + d
         path.plot(*np.stack((a, b)).T, "-|", color=INK, ms=5, lw=1.5)
         label = "3, 4" if i == 3 else str(i)
-        xy = [(8, -14), (10, 3), (10, -15), (6, 14), (0, 0), (1, -16), (1, 9)][i]
+        xy = [(8, -14), (10, 3), (22, -14), (6, 14), (0, 0), (1, -16), (1, 9)][i]
         path.annotate(label, gate.p[:2], xy, textcoords="offset points", color=INK, fontsize=12)
     path.scatter(x[0], y[0], s=48, c=RED, marker="D", zorder=3)
     path.annotate("Start", (x[0], y[0]), (0, 11), textcoords="offset points", color=RED, ha="center")
