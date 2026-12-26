@@ -10,7 +10,8 @@ from matplotlib.ticker import AutoMinorLocator
 
 ROOT = Path(__file__).parents[1]
 STYLE = {
-    "font.sans-serif": ["DejaVu Sans"],
+    "font.family": "serif",
+    "font.serif": ["Times New Roman", "Liberation Serif", "STIXGeneral"],
     "font.size": 11,
     "axes.linewidth": 1.1,
     "xtick.direction": "in",
@@ -25,13 +26,13 @@ STYLE = {
     "lines.markersize": 5.5,
     "legend.frameon": False,
     "legend.fontsize": 10,
-    "axes.labelcolor": "#132e46",
-    "axes.edgecolor": "#41586c",
+    "axes.labelcolor": "black",
+    "axes.edgecolor": "black",
 }
 BEST = {"color": "black", "marker": "s", "label": "replanned"}
 FLOWN = {
-    "mpc": {"color": "#165eab", "marker": "o", "label": "MPC"},
-    "geometric": {"color": "#007764", "marker": "^", "label": "geometric"},
+    "mpc": {"color": "#154598", "marker": "o", "label": "MPC"},
+    "geometric": {"color": "#bf2419", "marker": "^", "label": "geometric"},
 }
 NAMES = {"mass": "mass", "drag": "drag", "motor_tau": "motor time constant", "v_pitch": "thrust loss speed"}
 
